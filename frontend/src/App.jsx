@@ -3,8 +3,7 @@ import './App.css'
 import DashboardStats from './DashboardStats'
 import CustomerCharts from './CustomerCharts'
 
-// One place that decides which backend to call.
-//  - Local dev: falls back to FastAPI on your machine.
+
 //  - Production (Vercel): comes from the VITE_API_URL environment variable.
 const API_URL = (
   import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000'
